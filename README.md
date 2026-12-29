@@ -1,4 +1,4 @@
 # Boddupalli Charan Teja
 
 🌐 Portfolio:
-https://charan-teja-portfolio.vitara.app
+https://charan-teja-portfolio.bolt.host
